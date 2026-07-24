@@ -1,1 +1,0 @@
-# pfsense-suricata-elk-winlogbeat-filebeat-integration-for-Windows-and-kali
